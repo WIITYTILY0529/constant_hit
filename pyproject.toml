@@ -1,0 +1,21 @@
+[project]
+name = "constant-hit"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "matplotlib",
+  "numpy",
+  "pandas",
+  "POT",
+  "pyarrow",
+  "pybaseball",
+  "scipy",
+  "seaborn",
+  "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,11 @@
+# Windows dependencies: project metadata and direct imports.
+POT
+matplotlib
+numpy
+pandas<3
+pyarrow
+pybaseball
+pytest
+scipy
+seaborn
+tqdm

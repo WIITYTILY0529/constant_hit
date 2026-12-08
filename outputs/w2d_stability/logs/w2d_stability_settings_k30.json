@@ -1,0 +1,30 @@
+{
+  "K": 30,
+  "R": 10,
+  "NB": 200,
+  "boot": 2000,
+  "min_cells": 30,
+  "naive_min": 50,
+  "seed": 0,
+  "quads": [
+    [
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    [
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  ],
+  "zones_mirrored": "L: z' = 6 - z (zone 1 = pull line)",
+  "sd_ev": 13.929960405935049,
+  "sd_la": 27.58923308889992,
+  "statcast_dir": "<workspace>/07_Datasets/01_Statcast/raw/pitch_by_pitch",
+  "batted_balls": 600794,
+  "cells": 1225,
+  "seconds": 59
+}

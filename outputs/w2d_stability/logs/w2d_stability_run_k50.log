@@ -1,0 +1,12 @@
+(NumPy RuntimeWarnings about empty slices for zone 5, which has 1 cell at K = 50, were removed from this log.)
+loaded 600,794 batted balls; SD_EV=13.93 mph, SD_LA=27.59 deg
+655 cells; observed done (3s)
+null done (54s)
+  zone  cells  batter_sides  r_obs  r_obs_ci_lo  r_obs_ci_hi  spearman_obs  r_null_mean  r_null_p95  r_excess  p_perm  r_naive  naive_cells  r_naive_w2d_vs_n
+     1     45            30  0.330        0.025        0.555         0.336        0.130       0.348     0.200   0.075    0.193          118            -0.341
+     2    275           173  0.124        0.009        0.248         0.110        0.120       0.216     0.004   0.483    0.461          537            -0.522
+     3    183           114  0.135        0.012        0.261         0.177        0.183       0.298    -0.048   0.756    0.357          365            -0.465
+     4    151            96  0.115       -0.050        0.256         0.104        0.170       0.322    -0.055   0.682    0.472          302            -0.427
+     5      1             1    NaN          NaN          NaN           NaN          NaN         NaN       NaN     NaN    0.697            4             0.170
+pooled    655           174  0.141        0.064        0.217           NaN        0.154       0.211    -0.012   0.622    0.414         1326            -0.456
+done in 57s

@@ -1,0 +1,52 @@
+{
+  "K": 100,
+  "R": 10,
+  "B": 1000,
+  "league_reps": 200,
+  "alpha": 0.05,
+  "seed": 0,
+  "cauchy_cap": 0.9,
+  "self_vs_others_p": "log-normal predictive (Student t), MVN min-p",
+  "pairs": [
+    [
+      2021,
+      2022
+    ],
+    [
+      2022,
+      2023
+    ],
+    [
+      2023,
+      2024
+    ],
+    [
+      2024,
+      2025
+    ]
+  ],
+  "groups": {
+    "1": [
+      5,
+      4
+    ],
+    "2": [
+      4,
+      3
+    ],
+    "3": [
+      3,
+      2
+    ],
+    "4": [
+      2,
+      1
+    ]
+  },
+  "sd_ev": 13.929960405935049,
+  "sd_la": 27.58923308889992,
+  "statcast_dir": "<workspace>/07_Datasets/01_Statcast/raw/pitch_by_pitch",
+  "max_batters": null,
+  "batted_balls": 600794,
+  "seconds": 959
+}

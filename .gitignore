@@ -1,0 +1,34 @@
+venv/
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+data/raw/statcast_raw.csv
+.pytest_cache/
+
+# Local generated files and large shared data
+._*
+.env
+.runtime/
+.vscode/
+*.parquet
+
+# Superseded code, notes and figures, kept locally only (not published)
+archive/
+
+# Packaging and notebook artifacts
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# OS, editor, and Office lock files
+Thumbs.db
+.idea/
+~$*
+.env.*
+
+# Local AI-assistant instructions
+.claude/
+AGENTS.md
+CLAUDE.md

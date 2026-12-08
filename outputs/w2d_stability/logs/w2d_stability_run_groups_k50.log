@@ -1,0 +1,10 @@
+loaded 600,794 batted balls; SD_EV=13.93 mph, SD_LA=27.59 deg
+1330 cells; observed done (4s)
+null done (77s)
+  zone  cells  batter_sides  r_obs  r_obs_ci_lo  r_obs_ci_hi  spearman_obs  r_null_mean  r_null_p95  r_excess  p_perm  r_naive  naive_cells  r_naive_w2d_vs_n
+     1    215           134  0.050       -0.103        0.195         0.032        0.202       0.292    -0.152   1.000    0.530          440            -0.537
+     2    349           213  0.210        0.113        0.307         0.222        0.200       0.284     0.010   0.398    0.538          674            -0.622
+     3    402           239  0.170        0.069        0.273         0.213        0.193       0.274    -0.023   0.682    0.545          764            -0.654
+     4    364           219  0.059       -0.051        0.170         0.085        0.173       0.260    -0.114   0.980    0.506          696            -0.646
+pooled   1330           243  0.120        0.059        0.183           NaN        0.193       0.238    -0.073   1.000    0.530         2574            -0.607
+done in 84s
